@@ -1,0 +1,2 @@
+"index","member_position","latitude","longitude","n_clim_rows","raw_to_clim_verified","best_raw_timestamp_minus_row_start_hours","radiation_start_minus_row_start_hours","verdict"
+400,9,70.4041676839193,-86.8875010172526,728,TRUE,0,-3,"YES: radiation is used 3 hours LATE on the fixed-step model clock."

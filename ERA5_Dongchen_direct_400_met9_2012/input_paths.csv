@@ -1,0 +1,4 @@
+"type","path"
+"original_ERA5_values","/projectnb/dietzelab/dongchen/anchorSites/ERA5/ERA5_2012.nc"
+"original_Dongchen_clim_values","/projectnb/dietzelab/dongchen/anchorSites/NA_runs/ERA5_2012_2024/ERA5_400_9/ERA5.9.2012-01-01.2024-12-31.clim"
+"CF_coordinates_only","/projectnb/dietzelab/dongchen/anchorSites/NA_runs/ERA5_2012_2024/ERA5_400_9/ERA5.9.2012.nc"

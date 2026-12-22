@@ -1067,7 +1067,9 @@ write.config.SIPNET <- function(defaults, trait.values, settings, run.id, inputs
     )
   }
 
-
+#### Set the inilitter = 0
+param[param[, 1] == "litterInit", 2] <- 0
+  
   utils::write.table(
     param,
     file.path(rundir, "sipnet.param"),
